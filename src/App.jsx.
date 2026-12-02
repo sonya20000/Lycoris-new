@@ -1,0 +1,22 @@
+export default function App() {
+  return (
+    <main className="app">
+      <header className="header">
+        <div className="logo">LYCORIS</div>
+        <div className="subtitle">PUBG MOBILE TOURNAMENTS</div>
+      </header>
+
+      <section className="welcome">
+        <p className="eyebrow">TOURNAMENT PLATFORM</p>
+        <h1>Твоя игра. Твои победы.</h1>
+        <p className="description">
+          Платформа для турниров PUBG Mobile.
+          Создавай команды, участвуй и побеждай.
+        </p>
+        <button className="primary-button">
+          Смотреть турниры
+        </button>
+      </section>
+    </main>
+  );
+}
